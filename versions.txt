@@ -1,0 +1,3 @@
+shopmesh-firmware 1
+collector esp32c3 10 1356432 fb4a02a5c72fc6113ae4ad34cf3e6cd8 collector/collector-esp32c3-10.bin
+gate esp32c3 10 977760 35c88b2b10e033ab0ee8cbd81a8fbc51 gate/gate-esp32c3-10.bin
